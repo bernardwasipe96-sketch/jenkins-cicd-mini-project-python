@@ -15,6 +15,11 @@ def add(a, b):
     return a + b
 
 
+def subtract(a, b):
+    """Return the difference of two numbers."""
+    return a - b
+
+
 @app.route("/")
 def home():
     return jsonify(message="Hello from the CI/CD mini project", status="ok")
